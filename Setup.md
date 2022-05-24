@@ -20,3 +20,5 @@ Install the following dependencies:
 
 
 Further instructions on installing and troubleshooting can be found [here](https://github.com/RENCI/fuse-agent/wiki).
+
+Next: [Running](https://github.com/RENCI/fuse-tool-cellfie/wiki/Running)
