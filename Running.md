@@ -1,5 +1,5 @@
 ## Start
-To start the docker container of `fuse-tool-cellfie`, run the follwoing command in the root dir:
+To start the docker container of `fuse-tool-cellfie`, run the following command in the root dir:
 ```
 ./up.sh
 ```
