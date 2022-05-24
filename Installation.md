@@ -13,3 +13,5 @@ Install the following dependencies:
 ```docker volume create --opt type=none --opt o=bind --opt device=/path/to/fuse-tool-cellfie/CellFie/input cellfie-input-data. For example, docker volume create --opt type=none --opt o=bind --opt device=/Users/john-doe/ImmCellFIE/fuse-tool-cellfie/CellFie/input cellfie-input-data```
 
 Note: `/path/to/fuse-tool-cellfie` should be replaced by the path to the `fuse-tool-cellfie` dir.
+
+Further instructions on installing and troubleshooting can be found [here](https://github.com/RENCI/fuse-agent/wiki).
