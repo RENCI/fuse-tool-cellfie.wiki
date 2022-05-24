@@ -4,4 +4,4 @@
 * `fuse-tool-cellfie` is designed to be "[**F**AIR](https://www.go-fair.org/)", **U**sable, **S**ustainable, and **E**xtensible.
 
 
-Next steps: [Setup](https://github.com/RENCI/fuse-tool-cellfie/wiki/Setup)
+Next: [Setup](https://github.com/RENCI/fuse-tool-cellfie/wiki/Setup)
