@@ -2,3 +2,6 @@
    * More information about the ImmCellFIE tools can be found [here](https://github.com/RENCI/fuse-agent/wiki/Architecture).
 
 * `fuse-tool-cellfie` is designed to be "[**F**AIR](https://www.go-fair.org/)", **U**sable, **S**ustainable, and **E**xtensible.
+
+
+Next steps: [Setup](https://github.com/RENCI/fuse-tool-cellfie/wiki/Setup)
