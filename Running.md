@@ -3,6 +3,7 @@
 ```
 ./up.sh
 ```
+  * This would launch the tool at `http://localhost:{API_PORT}/docs`.
 
 * To validate that the container has launched successfully, run the following command to launch `fuse-tool-cellfie` docs on `localhost`:
 
