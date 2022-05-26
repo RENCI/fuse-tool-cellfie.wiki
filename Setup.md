@@ -79,4 +79,4 @@ docker volume create --opt type=none --opt o=bind --opt device=/path/to/fuse-too
 
 Further instructions on installing and troubleshooting can be found [here](https://github.com/RENCI/fuse-agent/wiki).
 
-Next: [Running](https://github.com/RENCI/fuse-tool-cellfie/wiki/Running)
+Next: [Deployment](https://github.com/RENCI/fuse-tool-cellfie/wiki/Deployment)
